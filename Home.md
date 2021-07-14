@@ -1,8 +1,6 @@
-Precautions
+## [Precautions](https://github.com/chunibyocola/sc-translator-crx/wiki/Precautions)
 
-Instructions
-
-Features display
+## [Features display](https://github.com/chunibyocola/sc-translator-crx/discussions/19)
 
 ## Install
 * [Chrome](https://chrome.google.com/webstore/detail/sctranslator/icfnljfpacimpcbpammmbclmhenimhfc)
