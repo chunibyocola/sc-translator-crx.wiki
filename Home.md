@@ -10,7 +10,7 @@ If you want to use the URL suffix of "**.cn**" in some translate source like "Bi
 * "Link to the keyboard shortcuts page" is unavailable.
 
 ## Features display
-ScTranslator provide a lot of features that can help you have a better experience.
+ScTranslator provides a lot of features that can help you have a better experience.
 You can see some features [here](https://github.com/chunibyocola/sc-translator-crx/discussions/19).
 
 ## Install
