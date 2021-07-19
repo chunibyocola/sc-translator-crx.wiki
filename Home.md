@@ -6,7 +6,7 @@ After installing or updating this extension, if you need to use this extension i
 If you want to use the URL suffix of "**.cn**" in some translate source like "Bing", you can check the `Use '.cn' in URL` option.
 
 ### In Firefox
-* "PDF Viewer" is unavailable.
+* The link of "Customize keyboard shortcut" is unavailable.
 * "Link to the keyboard shortcuts page" is unavailable.
 
 ## Features display
