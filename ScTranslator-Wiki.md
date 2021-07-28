@@ -9,6 +9,9 @@ If you want to use the URL suffix of "**.cn**" in some translate source like "Bi
 * The link of "Customize keyboard shortcut" is unavailable.
 * "Link to the keyboard shortcuts page" is unavailable.
 
+### Web page translating
+* You can only active "web page translating" through "Translate the current page" keyboard shortcut or "Translate the current page" context menu.
+
 ## Features display
 ScTranslator provides a lot of features that can help you have a better experience.
 
