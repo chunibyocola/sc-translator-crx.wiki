@@ -1,4 +1,3 @@
-# ScTranslator Wiki
 ScTranslator is a translate extension for chrome, focus on providing a great inline web translation experience.
 ## Precautions
 After installing or updating this extension, if you need to use this extension in existing web page, please refresh the web page first.
