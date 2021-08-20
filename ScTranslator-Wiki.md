@@ -7,7 +7,6 @@ If you want to use the URL suffix of "**.cn**" in some translate source like "Bi
 
 ### In Firefox
 * The link of "Customize keyboard shortcut" is unavailable.
-* "Link to the keyboard shortcuts page" is unavailable.
 
 ### Web page translating
 * You can only active "web page translating" through "Translate the current page" keyboard shortcut or "Translate the current page" context menu.
